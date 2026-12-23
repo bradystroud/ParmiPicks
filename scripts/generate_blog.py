@@ -240,7 +240,7 @@ def generate_blog_with_openai(existing_titles, reviews):
     client = OpenAI()
 
     response = client.chat.completions.parse(
-        model="gpt-6.2-astra",
+        model="gpt-6.3-astra",
         messages=[
             {
                 "role": "system",
@@ -287,7 +287,7 @@ def check_originality(blog, existing_titles):
 
     client = OpenAI()
     response = client.chat.completions.parse(
-        model="gpt-6.2-astra",
+        model="gpt-6.3-astra",
         messages=[
             {"role": "system", "content": "You are a strict editor who prevents duplicate content on a blog."},
             {"role": "user", "content": prompt},
